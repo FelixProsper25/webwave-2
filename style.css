@@ -1,0 +1,437 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(images/image2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: "Bitter", serif;
+}
+    .header {
+    background-color: white;
+    width: 100%;
+    /* height: 80px; */
+    display: flex;
+    padding: 20px 10%;
+    /* padding-inline: 5rem; */
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 50;
+}
+.writers-name {
+    font-size: 20px;
+}
+
+.items-list {
+    display: none;
+
+}
+
+.items-list,
+li {
+    list-style: none;
+}
+.item-link {
+    text-decoration-line: none;
+    color: black;
+    /* padding-left: 30px; */
+}
+.bar-con{
+    display: grid;
+    gap: 4px;
+
+}
+.bar{
+    background-color: black;
+    width: 40px;
+    height: 5px;
+    cursor: pointer;;
+    border-radius: 2px;
+}
+
+.second-div {
+    background-image: url(images/image1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    height: 100%;
+    background-position: center;
+    position: relative;
+}
+
+.text-area {
+    border: 1px solid ghostwhite;
+    border: none;
+    background-color: rgb(242, 220, 201);
+    width: 350px;
+    height: 180px;
+    position: absolute;
+    top: 300px;
+    right: 20px;
+}
+
+.text {
+    font-size: 25px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.write-up {
+    margin-top: 10px;
+    margin-left: 30px;
+    font-size: 15px;
+
+}
+.website-text {
+    background-color: white;
+    height: 100%;
+
+
+}
+
+.inside-website-text {
+    width: 60%;
+    margin: 0 auto;
+    padding-top: 100px;
+}
+
+.For-websites {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.container-for-unnessary-writeup {
+    gap: 2rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 5px 0;
+}
+
+.unnessary-writeup {
+    line-height: 20px;
+    font-size: 15px;
+}
+
+.vertical-line {
+     border-bottom: 4px solid gray;
+     width: 250px;
+     padding-left: 20px;
+    
+}
+.lorem-container {
+    background-color: rgb(230, 212, 197);
+    height: 100vh;
+
+}
+
+.display {
+    display: grid;
+    grid-template-columns: 1 1;
+    padding-top: 100px;
+    margin: 0 auto;
+    width: 60%;
+}
+
+.number {
+    font-size: 70px;
+    text-align: center;
+    font-family: "Playfair Display", "Bitter",
+        serif;
+    margin-bottom: 20px;
+}
+
+.sales {
+    font-size: 20px;
+    text-align: center;
+    padding: 5px;
+}
+
+.lorem-text {
+    margin-top: 10px;
+    color: rgb(95, 93, 93);
+    margin-left: 25px;
+}
+
+
+/* Fall back screen */
+
+
+/* .pulse{
+    width: 100px;
+    height: 100px;
+    background-color: #1e344e;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+@keyframes pulse{
+    0%{transform: scale(1);
+    background-color: #1e344e;
+    }
+    50%{
+        transform: scale(1.2);
+        background-color: #3a5f8c;
+    }
+    100%{transform: scale(1);
+    background-color: #1e344e;
+    }
+
+}
+.parent{
+margin-top: 3rem;
+position: relative;
+height: 400px;
+overflow: hidden;
+}
+.left,.right{
+    position: absolute;
+    width: 30%;
+    height: 100px;
+    background-color: #1e344e;
+
+}
+.left{
+    top: 0;
+    left: -50%;
+    animation: left-right 2s forwards;
+}
+@keyframes left-right{
+    0%{ left: -50%; opacity: 0;}
+    100%{left: 0; opacity: 1;}
+}
+.right{
+    top: 0;
+    right: -50%;
+    animation: right-left 2s forwards;
+}
+@keyframes right-left{
+    0%{ right: -50%; opacity: 0;}
+    100%{right: 0; opacity: 1;}
+} */
+.fa-clock {
+    margin-top: 200px;
+    font-size: 100px;
+}
+
+/* big screen */
+@media only screen and (min-width: 760px) {
+    .header {
+    background-color: white;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    padding-inline: 10rem;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 50;
+}
+
+.writers-name {
+    font-size: 20px;
+}
+
+.items-list {
+    display: flex;
+
+}
+
+.items-list,
+li {
+    list-style: none;
+}
+
+.item-link {
+    text-decoration-line: none;
+    color: black;
+    padding-left: 30px;
+}
+
+.bar-con{
+    display: none;
+    gap: 4px;
+
+}
+.bar{
+    background-color: black;
+    width: 40px;
+    height: 5px;
+    cursor: pointer;;
+    border-radius: 2px;
+}
+
+.second-div {
+    background-image: url(images/image1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    height: 90vh;
+    background-position: center;
+    position: relative;
+}
+
+.text-area {
+    border: 1px solid ghostwhite;
+    border: none;
+    background-color: rgb(242, 220, 201);
+    width: 420px;
+    height: 220px;
+    position: absolute;
+    top: 400px;
+    right: 320px;
+}
+
+.text {
+    font-size: 45px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.write-up {
+    margin-top: 10px;
+    margin-left: 30px;
+    font-size: 15px;
+
+}
+
+.website-text {
+    background-color: white;
+    height: 80vh;
+
+}
+
+.inside-website-text {
+    width: 60%;
+    margin: 0 auto;
+    padding-top: 100px;
+}
+
+.For-websites {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container-for-unnessary-writeup {
+    gap: 2rem;
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+    margin: 10px 30px;
+}
+
+.unnessary-writeup {
+    line-height: 25px;
+}
+
+.vertical-line {
+
+        border-left: 4px solid gray;
+        height: 120px;
+        padding-left: 20px;
+        margin-left: 10px;
+}
+
+.lorem-container {
+    background-color: rgb(230, 212, 197);
+    height: 60%;
+
+
+}
+
+.display {
+    display: flex;
+    padding-top: 100px;
+    margin: 0 auto;
+    width: 60%;
+}
+
+.number {
+    font-size: 70px;
+    text-align: center;
+    font-family: "Playfair Display", "Bitter",
+        serif;
+    margin-bottom: 20px;
+}
+
+.sales {
+    font-size: 20px;
+    text-align: center;
+    padding: 5px;
+}
+
+.lorem-text {
+    margin-top: 10px;
+    color: rgb(95, 93, 93);
+    margin-left: 25px;
+}
+
+.background-white {
+    background-color: white;
+    height: 180px;
+}
+
+.fixed-background-image {
+    height: 500px;
+    position: relative;
+}
+
+.absolute-div {
+    height: 600px;
+    background-color: rgb(138, 123, 110);
+    width: 26%;
+    position: absolute;
+    top: -50px;
+    left: 200px;
+    padding: 70px 50px;
+
+}
+
+.question {
+    color: white;
+    font-size: 30px;
+    font: "Playfair Display 400 normal";
+    margin-bottom: 50px;
+
+}
+
+.answer {
+    color: white;
+    margin-top: 30px;
+    line-height: 25px;
+}
+
+.answer2 {
+    color: white;
+    margin-top: 30px;
+    line-height: 25px;
+    margin-bottom: 80px;
+}
+
+.Read-blog {
+    color: black;
+    font-size: 20px;
+    text-decoration-line: none;
+    background-color: white;
+    padding: 15px 60px;
+    margin: 50px 40px;
+    border: 1px solid black;
+    border: none;
+}
+
+.Read-blog:hover {
+    background-color: rgb(240, 226, 221);
+}
+
+.image-illustration {
+    background-color: white;
+    height: 60vh;
+}
+
+}
